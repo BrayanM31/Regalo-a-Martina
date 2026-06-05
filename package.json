@@ -1,0 +1,7 @@
+{
+  "name": "la-casa-que-te-espera",
+  "version": "0.1.0",
+  "description": "Un regalo de cumpleanos hecho con carino.",
+  "scripts": { "start": "live-server" },
+  "devDependencies": { "live-server": "^1.2.2" }
+}
